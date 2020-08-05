@@ -7,3 +7,5 @@ Actividad: Se reúnen en grupos para comprimir y descomprimir un ejemplo de los 
 Quiz # 9
 
 Actividad: Se realizaron grupos para planear que les gustaría ver de base de datos.
+
+Se dio una introducción a base de datos.
